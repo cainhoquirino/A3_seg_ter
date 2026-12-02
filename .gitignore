@@ -1,0 +1,13 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# Segredos
+.env
+kaggle.json
+*.key
+# Arquivos temporários do Office / SO
+~$*
+.DS_Store
+Thumbs.db
